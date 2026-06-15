@@ -1,0 +1,377 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    --color1:#733A19;
+    --color2:#D9BD9C;
+    --color3:#D9D9D9;
+    --color4:#262626;
+}
+main{
+    min-height: 100vh;
+}
+.inicio{
+    background: linear-gradient(rgba(5,7,12,0.4),rgba(5,7,12,0.4)),
+    url("https://images.squarespace-cdn.com/content/v1/530e6f89e4b0f62bb1b853af/1415804413001-EY599HTB0S4UHJB48WVN/IMG_6516.JPG")
+    no-repeat center center fixed;
+
+    background-size: cover;
+    color: white;
+}
+#contenedor{    
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translateX(-50%) translateY(-50%);
+    text-align: center;  
+    font-family: Helvetica, sans-serif;    
+}
+#navegador{
+    position: sticky;
+    top:0;
+    background-color: white;
+    z-index: 20;
+    border:1px solid white;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    margin:20px;
+}
+.menu li{
+    padding:10px
+}
+.menu li a{
+    text-decoration: none;
+    padding:10px;
+    text-transform: uppercase;
+    color:white
+}
+.menu li a:hover{
+    opacity: 0.5;
+}
+
+.redes{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    
+}
+.redes li a{
+    padding: 5px;
+}
+.redes li a:hover{
+    opacity: 0.5;
+}
+.redes li a img{
+    filter: invert(100%);
+}
+h1{
+    font-size: 5em;
+    letter-spacing: 7px;
+    padding:20px;
+    font-style: italic;
+    text-align: center;
+    
+}
+
+span{
+    font-style: oblique;
+    opacity: 0.75;
+}
+h2{
+    font-size: 1.5em;
+    margin: 20px;
+    text-align: center;
+    
+}
+#cafe{
+    width: 80%;
+    max-width: 1100px;
+    margin:auto;
+}
+#cafe nav ul a{
+    color:blue
+}
+.activo{
+    border-bottom: 2px solid tomato;
+}
+#contenido{
+    padding:20px;
+}
+#bebe img{
+    width: 100%;
+}
+#cafe .redes li a img{
+    filter: invert(0);
+}
+h1 a{
+    color:var(--color4);
+    text-decoration: none;
+    
+}
+h1 a:hover{
+    opacity: 50%;
+}
+#taza{
+     float:left; 
+     margin:10px;    
+}
+#cafeina{
+    float:right;
+    margin:10px;
+}
+#foto{
+    width:50px;
+    border-radius: 50%;    
+}
+figure{
+    float:right;
+    text-align: center;
+    font-size: 0.8em;
+    color:#733A19
+}
+#contenido p{
+    text-align: justify;
+    padding:20px;
+    color: var(--color1);
+    
+
+}
+
+/*Galeria
+# Esto es el contenedor donde meterémos las imágenes*/
+#galeria {
+  /*width: 1250px;  /*el ancho nos limitara el numero de imagenes por fila.  */
+  margin: auto; /*# esto es para centrar todas las imagenes*/
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.item {
+    width: 30%;  
+    margin:10px;
+    text-align: center; 
+     
+}
+
+.item img {
+  width:100%;
+  box-shadow: 5px 5px 5px var(--color4);
+  
+}
+.item a{
+    opacity: 0.7;
+}
+.item a:hover{
+    opacity: 1;
+}
+#contenido .item p{
+    text-align: center;
+    color:var(--color1);
+    font-style: italic;
+   
+}.video{
+    border:4px double var(--color4);
+    position:relative;
+    padding-bottom: 56.25%;
+    height:0 ;
+    margin-top: 10px;
+    box-shadow: 5px 5px 5px var(--color4);
+    z-index: 10;
+
+}
+.video iframe{
+    width: 100%;
+    position:absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+
+}
+/*NOSOTROS*/
+.banner-titulo{
+    background:#2a2a2e;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin:20px 0;
+}
+
+.banner-titulo h2{
+    margin:0;
+}
+
+.contenedor-nosotros{
+    display:grid;
+    grid-template-columns: 2fr 0.8fr;
+    gap:35px;
+    align-items:start;
+}
+
+.texto-nosotros h3{
+    margin-bottom:20px;
+    color: #f19a36;
+}
+
+.texto-nosotros p{
+    text-align:justify;
+    line-height: 1.6;
+    margin-bottom:20px;
+    padding-bottom:10px;
+    color: #f19a36;
+}
+
+.publicidad img{
+    width:100%;
+    height:930px;
+    object-fit:cover;
+}
+
+.galeria-nosotros{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    margin-top:50px;
+}
+
+.galeria-nosotros img{
+    width:100%;
+    max-width:370px;
+    display:block;
+}
+
+.footer-principal{
+    background:#2a2a2e;
+    color:white;
+    text-align:center;
+    margin-top:30px;
+    padding:15px 0;
+}
+
+.footer-principal p{
+    margin-bottom:15px;
+}
+
+.footer-principal .redes{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer-principal .redes img{
+    width:35px;
+    height:35px;
+}
+/* CONTACTOS */
+.contenedor-contactos{
+    background:linear-gradient(to bottom left, white, #e9d5bef8,#c9b49a );
+    padding:30px;
+    margin:20px auto;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:40px;
+}
+.bloque-info-contacto h2,
+.bloque-formulario h2,
+.titulo-horario{
+    color:#a63d2d;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.tabla-contacto{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:20px;
+}
+
+.tabla-contacto td{
+    border:1px solid #ffffff;
+    padding:10px;
+}
+
+.bloque-ventas{
+    border:1px solid #ffffff;
+    padding:10px;
+}
+
+.formulario-comentario .campo{
+    margin-bottom:10px;
+}
+
+.formulario-comentario label{
+    display:block;
+    margin-bottom:3px;
+}
+
+.formulario-comentario input,
+.formulario-comentario textarea{
+    width:100%;
+    padding:6px;
+    border:1px solid #aaa;
+}
+
+.formulario-comentario textarea{
+    height:90px;
+    resize:none;
+}
+
+.btn-enviar{
+    width:100%;
+    padding:10px;
+    background:#777;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.bloque-mapa{
+    grid-column: 1 / 3;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top:20px;
+}
+
+.bloque-mapa iframe{
+    width:500px;
+    height:280px;
+    border:1px solid #d8c5b1;
+}
+
+.bloque-mapa iframe{
+    width:80%;
+    height:350px;
+    border:0;
+}
+.titulo-mapa{
+    text-align:center;
+    margin-bottom:10px;
+    color:#a63d2d;
+    font-size:18px;
+    font-weight:bold;
+    width:100%;
+}
+.bloque-imagen{
+    margin-top:20px;
+    padding:10px;
+    display:flex;
+    justify-content:center;
+}
+
+.bloque-imagen img{
+    width:100%;
+    max-width:350px;
+    border:6px solid white;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
